@@ -111,9 +111,9 @@ namespace backend.Repositories
                         myCommand.Parameters.AddWithValue("@Email", user.Email);
                         myCommand.Parameters.AddWithValue("@Phone", user.Phone);
                         myCommand.Parameters.AddWithValue("@Password", user.Password);
-                        myCommand.Parameters.AddWithValue("@Address", user.Address);
-                        myCommand.Parameters.AddWithValue("@City", user.City);
-                        myCommand.Parameters.AddWithValue("@PostalCode", user.PostalCode);
+                        myCommand.Parameters.AddWithValue("@Address", (object?)user.Address ?? DBNull.Value);
+                        myCommand.Parameters.AddWithValue("@City", (object?)user.City ?? DBNull.Value);
+                        myCommand.Parameters.AddWithValue("@PostalCode", (object?)user.PostalCode ?? DBNull.Value);
                         myCommand.ExecuteNonQuery();
                         myCon.Close();
                     }
@@ -149,9 +149,9 @@ namespace backend.Repositories
                     myCommand.Parameters.AddWithValue("@Email", user.Email);
                     myCommand.Parameters.AddWithValue("@Phone", user.Phone);
                     myCommand.Parameters.AddWithValue("@Password", user.Password);
-                    myCommand.Parameters.AddWithValue("@Address", user.Address);
-                    myCommand.Parameters.AddWithValue("@City", user.City);
-                    myCommand.Parameters.AddWithValue("@PostalCode", user.PostalCode);
+                    myCommand.Parameters.AddWithValue("@Address", (object?)user.Address ?? DBNull.Value);
+                    myCommand.Parameters.AddWithValue("@City", (object?)user.City ?? DBNull.Value);
+                    myCommand.Parameters.AddWithValue("@PostalCode", (object?)user.PostalCode ?? DBNull.Value);
 
                     int rowsAffected = myCommand.ExecuteNonQuery();
                     myCon.Close();

@@ -44,7 +44,7 @@ namespace backend.Controllers
                 return BadRequest("Failed to create Order");
             }
 
-            return Ok();
+            return Ok(newOrder);
         }
 
         [HttpPut("{orderId}")]

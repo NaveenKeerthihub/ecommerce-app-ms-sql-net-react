@@ -89,7 +89,7 @@ namespace backend.Repositories
 
         public bool Add(Order order)
         {
-            string query = @"INSERT INTO dbo.ORDER 
+            string query = @"INSERT INTO dbo.[ORDER] 
                      (OrderDateTime, TotalPrice, OrderStatus, UserID) 
                      VALUES (@DateTime, @TotalPrice, @Status, @UserID)";
 

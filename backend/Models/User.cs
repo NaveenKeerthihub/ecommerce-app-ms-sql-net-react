@@ -4,7 +4,7 @@ namespace backend.Models
 {
     public class User
     {
-        public int UserID { get; }
+        public int UserID { get; set; }
         public string FirstName { get; set; }
         public string LastName { get; set; }
         public string Email { get; set; }
@@ -14,6 +14,10 @@ namespace backend.Models
         public string Address { get; set; }
         public string City { get; set; }
         public string PostalCode { get; set; }
+
+        public User()
+        {
+        }
 
         public User(int userId, string firstName, string lastName, string email, string phone, string password, string address = null, string city = null, string postalCode = null)
         {

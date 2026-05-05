@@ -126,7 +126,7 @@ namespace backend.Repositories
                 using (SqlCommand myCommand = new SqlCommand(query, myCon))
                 {
                     myCommand.Parameters.AddWithValue("@ProductID", product.ProductID);
-                    myCommand.Parameters.AddWithValue("@Name", product. Name);
+                    myCommand.Parameters.AddWithValue("@Name", product.Name);
                     myCommand.Parameters.AddWithValue("@Brand", product.Brand);
                     myCommand.Parameters.AddWithValue("@Description", product.Description);
                     myCommand.Parameters.AddWithValue("@ImageURL", product.ImageURL);
