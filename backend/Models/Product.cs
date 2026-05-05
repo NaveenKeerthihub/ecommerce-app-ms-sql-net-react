@@ -8,6 +8,10 @@ namespace backend.Models
         public string Description { get; set; }
         public string ImageURL { get; set; }
 
+        public Product()
+        {
+        }
+
         public Product(int productID, string name, string brand, string description, string imageURL)
         {
             ProductID = productID;

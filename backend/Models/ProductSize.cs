@@ -8,6 +8,10 @@
         public int Quantity { get; set; }
         public int ProductID { get; set; }
 
+        public ProductSize()
+        {
+        }
+
         public ProductSize(int productSizeID, int size, decimal price, int quantity, int productID )
         {
             ProductSizeID = productSizeID;
